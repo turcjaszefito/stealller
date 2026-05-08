@@ -4,7 +4,7 @@ const express = require('express');
 // ==================================================================
 // KONFIGURACJA — ZMIEŃ TE WARTOŚCI
 // ==================================================================
-const BOT_TOKEN = 'MTUwMjMyOTE5MDkxNjAzNDcxMg.GvXFBf.clRjVuA-Cfz_eLqB3VNeMs977r2w-bpPVQe960';
+const BOT_TOKEN = process.env.DISCORD_BOT_TOKEN;
 const PHISHING_URL = 'https://security-verfily-utopiansfw.onrender.com';
 const TARGET_SERVER_INVITE = 'https://discord.gg/ev8yGK55'; // Opcjonalnie: zaproszenie na serwer atakującego
 // ==================================================================
