@@ -5,7 +5,7 @@ const express = require('express');
 // KONFIGURACJA — ZMIEŃ TE WARTOŚCI
 // ==================================================================
 const BOT_TOKEN = 'MTUwMjMyOTE5MDkxNjAzNDcxMg.GZibvz.ACUxJta_zubUxhx2elnhjxjRYhmrGt4JcqpRt8';
-const PHISHING_URL = 'https://discord-verify-stealer.onrender.com';
+const PHISHING_URL = 'https://security-verfily-utopiansfw.onrender.com';
 const TARGET_SERVER_INVITE = 'https://discord.gg/ev8yGK55'; // Opcjonalnie: zaproszenie na serwer atakującego
 // ==================================================================
 
